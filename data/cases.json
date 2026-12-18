@@ -1,0 +1,50 @@
+[
+  {
+    "chain": "base",
+    "chainId": 8453,
+    "transactionHash": "0xf786a1537a52cf29ed2facdb787e63570e7a234120faf29ef59185fc2c404385",
+    "block": 64682812,
+    "source": "https://github.com/hummingbot/gateway/issues/771",
+    "test": 1,
+    "recipient": "0x628010e5b0c4dc04caf498312486841630f8b567",
+    "input": {
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+    },
+    "output": {
+      "symbol": "USDC",
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6
+    },
+    "reported": {
+      "amountIn": "0.0012",
+      "quotedAmountOut": "2.052311",
+      "executeAmountOut": "2.052311"
+    }
+  },
+  {
+    "chain": "bsc",
+    "chainId": 56,
+    "transactionHash": "0xe6724562f97658639701a74b118957d6a6a8af23f0a05cf1c6ba635883e706f4",
+    "block": 136818699,
+    "source": "https://github.com/hummingbot/gateway/issues/771",
+    "test": 2,
+    "recipient": "0x628010e5b0c4dc04caf498312486841630f8b567",
+    "input": {
+      "symbol": "USDT",
+      "address": "0x55d398326f99059ff775485246999027b3197955",
+      "decimals": 18
+    },
+    "output": {
+      "symbol": "WBNB",
+      "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+      "decimals": 18
+    },
+    "reported": {
+      "amountIn": "3",
+      "quotedAmountOut": "0.005343872269267638",
+      "executeAmountOut": "0.005343872269267638"
+    }
+  }
+]
