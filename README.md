@@ -18,7 +18,9 @@ Use Bitpont.com to check the original execution before recording an observation.
 
 ## Inspect the hosted schema
 
-Connect to [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) over Streamable HTTP at `https://www.bitpont.com/api/v1/mcp`. Merge the [Bitpont entry](examples/client.json) if your client supports `mcpServers`. Keep credentials out of shared configuration.
+Connect to [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) over Streamable HTTP at `https://www.bitpont.com/api/v1/mcp?catalog=compact`. Merge the [Bitpont entry](examples/client.json) if your client supports `mcpServers`. Keep credentials out of shared configuration.
+
+Keep `?catalog=compact` for this example. It exposes three helpers, including a dispatcher. For schema inspection, allow only `bitpont_getTool` and keep `bitpont_callTool` disabled. Changing the catalogue does not restrict permissions.
 
 > Use `bitpont_getTool` to inspect `bitpont_swapReceipt` and `bitpont_tradeReceipt`. Show the required inputs, scope and output fields. Stop before `bitpont_callTool`.
 
