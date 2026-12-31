@@ -6,7 +6,7 @@ Use Bitpont.com to check the original execution before recording an observation.
 
 ## Check one Bitpont swap
 
-1. Open **Trade receipt** in the original private workspace. Enter the original execution ID and select **Check receipt**. See [recovery guidance](https://www.bitpont.com/developers/agent-recovery/) if the response was interrupted. Avoid a second submission.
+1. Open **Trade receipt** in the original private workspace. If the form is hidden, find **Financial tasks & trade receipts** in Portfolio Activity and use **Open workspace** to return to the original workspace. Enter the original execution ID and select **Check receipt**. See [recovery guidance](https://www.bitpont.com/developers/agent-recovery/) if the response was interrupted. Avoid a second submission.
 2. Match the transaction ID, network, venue, wallet and token identities to the original order. Check that the execution is finalized and the output can be attributed to this swap.
 3. For supported Jupiter and fee-bearing KyberSwap executions, record the following evidence privately. Keep amounts as base-unit integers with the token and decimals. Leave unavailable fields unknown.
 
